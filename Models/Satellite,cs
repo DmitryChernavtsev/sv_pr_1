@@ -1,0 +1,11 @@
+namespace SatelliteDB.Models;
+
+public class Satellite
+{
+    public int Id { get; set; }
+    public string Name { get; set; }
+    public string Country { get; set; }
+    public DateTime LaunchDate { get; set; }
+    public string Orbit { get; set; }
+    public string Status { get; set; }  // Active, Inactive, Decayed
+}
